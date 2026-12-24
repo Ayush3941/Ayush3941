@@ -149,8 +149,8 @@
   <br>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#11](https://github.com/Chaguar/rfcs/pull/11#issuecomment-7864782216) in [Chaguar/rfcs](https://github.com/Chaguar/rfcs)
-2. 🗣 Commented on [#11](https://github.com/Chaguar/rfcs/pull/11#issuecomment-7084304297) in [Chaguar/rfcs](https://github.com/Chaguar/rfcs)
+1. 🗣 Commented on [#11](https://github.com/Chaguar/rfcs/pull/11#issuecomment-8035266617) in [Chaguar/rfcs](https://github.com/Chaguar/rfcs)
+2. 🗣 Commented on [#11](https://github.com/Chaguar/rfcs/pull/11#issuecomment-7864782216) in [Chaguar/rfcs](https://github.com/Chaguar/rfcs)
 3. 🎉 Merged PR [#1459](https://github.com/hyperledger-labs/fabric-smart-client/pull/1459) in [hyperledger-labs/fabric-smart-client](https://github.com/hyperledger-labs/fabric-smart-client)
 4. 🎉 Merged PR [#1458](https://github.com/hyperledger-labs/fabric-smart-client/pull/1458) in [hyperledger-labs/fabric-smart-client](https://github.com/hyperledger-labs/fabric-smart-client)
 5. 🗣 Commented on [#1459](https://github.com/hyperledger-labs/fabric-smart-client/pull/1459#issuecomment-4665984930) in [hyperledger-labs/fabric-smart-client](https://github.com/hyperledger-labs/fabric-smart-client)
